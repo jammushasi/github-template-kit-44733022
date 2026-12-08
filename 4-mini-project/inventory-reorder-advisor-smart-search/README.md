@@ -1,3 +1,4 @@
+
 # Inventory Reorder Advisor (AI-13)
 
 A Streamlit app that finds low-stock products in an inventory CSV, calculates how much to reorder using pandas, and uses a Groq-hosted OpenAI GPT-OSS model to draft one purchase request email per supplier and a priority summary. Emails are drafts for a store manager to review. Nothing is sent automatically.
@@ -7,6 +8,9 @@ A Streamlit app that finds low-stock products in an inventory CSV, calculates ho
 **Duration:** 3 hours
 **Tech stack:** Streamlit · Groq API · Pandas
 **Live app:** [Add Streamlit Community Cloud link after deployment]
+
+https://github.com/user-attachments/assets/915137a7-b65e-4d09-b8e5-8527e9b0119d
+
 
 ---
 

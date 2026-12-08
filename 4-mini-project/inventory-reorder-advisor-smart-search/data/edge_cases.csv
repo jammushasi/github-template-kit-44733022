@@ -1,0 +1,5 @@
+sku,product_name,supplier,stock_on_hand,avg_daily_sales,lead_time_days,unit_cost
+SKU-E001,Zero Sales Item,Northwind Traders,40,0,7,120.0
+SKU-E002,Negative Stock Item,Bluepeak Supplies,-5,4,10,85.5
+SKU-E003,Blank Supplier Item,,10,2,5,60.0
+SKU-E004,Non-numeric Stock Item,Sunrise Wholesale,abc,3,6,45.0

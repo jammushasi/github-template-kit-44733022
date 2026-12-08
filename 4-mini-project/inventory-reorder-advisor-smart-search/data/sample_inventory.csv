@@ -1,0 +1,21 @@
+sku,product_name,supplier,stock_on_hand,avg_daily_sales,lead_time_days,unit_cost
+SKU-0001,A4 Paper Ream (Standard),Bluepeak Supplies,140,19.4,3,668.09
+SKU-0002,Sticky Notes (Premium),Northwind Traders,89,20.5,20,46.22
+SKU-0003,Notebook A5 (Eco),Bluepeak Supplies,154,6.9,19,650.1
+SKU-0004,Whiteboard Marker (Eco),Sunrise Wholesale,225,21.2,16,732.3
+SKU-0005,Wireless Mouse (Premium),Bluepeak Supplies,13,0.7,8,209.48
+SKU-0006,LED Desk Lamp (Standard),Sunrise Wholesale,47,23.0,6,765.8
+SKU-0007,File Folder (Standard),Greenleaf Distributors,235,18.3,4,89.34
+SKU-0008,A4 Paper Ream (Eco),Northwind Traders,147,9.1,14,60.33
+SKU-0009,A4 Paper Ream (Standard),Greenleaf Distributors,20,7.2,12,264.62
+SKU-0010,Wireless Mouse (Premium),Bluepeak Supplies,166,19.3,14,609.75
+SKU-0011,Stapler (Eco),Metro Essentials,311,21.2,5,235.43
+SKU-0012,File Folder (Standard),Metro Essentials,327,14.1,11,305.37
+SKU-0013,Notebook A5 (Premium),Greenleaf Distributors,117,23.2,4,255.61
+SKU-0014,Wireless Mouse (Standard),Metro Essentials,224,6.7,21,459.32
+SKU-0015,USB-C Cable (Standard),Bluepeak Supplies,146,26.6,17,675.59
+SKU-0016,Sticky Notes (Premium),Sunrise Wholesale,438,16.4,21,213.0
+SKU-0017,Ballpoint Pen (Standard),Northwind Traders,505,29.9,19,154.5
+SKU-0018,Ballpoint Pen (Premium),Greenleaf Distributors,152,5.2,16,544.38
+SKU-0019,Notebook A5 (Eco),Metro Essentials,283,14.3,11,120.81
+SKU-0020,Wireless Mouse (Standard),Sunrise Wholesale,656,26.6,11,402.59
